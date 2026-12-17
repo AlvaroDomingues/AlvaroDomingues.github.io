@@ -165,7 +165,6 @@ export const jobs = [
     company: "Venda ERP",
     headline: "Notas fiscais e pagamentos em um ERP em nuvem",
     stack: ["C#", ".NET", "Angular", "MongoDB", "AWS"],
-    period: "Março de 2026 até hoje",
     text: "ERP em nuvem para pequenas e médias empresas, com vendas, estoque, financeiro, fiscal e logística.",
     points: [
       "Emissão de notas fiscais eletrônicas (NF-e, NFC-e, NFS-e e MDF-e) conforme as regras brasileiras.",
@@ -180,7 +179,6 @@ export const jobs = [
     company: "2Day IT Solutions",
     headline: "Sistema web usado por mais de 7.000 pessoas",
     stack: ["PHP", "Laravel", "Vue.js", "Python", "MySQL", "PostgreSQL"],
-    period: "Novembro de 2024 a março de 2026",
     text: "Software sob demanda, incluindo um sistema usado por mais de 7.000 pessoas.",
     points: [
       "Recursos colaborativos em tempo real.",

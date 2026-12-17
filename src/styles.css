@@ -95,7 +95,6 @@ dt { font-weight: 700; }
 .jobs article { display: grid; grid-template-columns: 5fr 7fr; gap: 1.5rem clamp(2rem, 6vw, 6rem); margin-top: clamp(2.5rem, 5vw, 4rem); }
 .jobs h3 { font-size: clamp(1.5rem, 2.4vw, 2rem); line-height: 1.15; margin-bottom: 0.5rem; }
 .jobs .button { margin-top: clamp(2.5rem, 5vw, 4rem); }
-.jobs .period { color: var(--folha); }
 .job-text { font-size: 1.1875rem; line-height: 1.5; max-width: 52ch; }
 .jobs ul { display: grid; gap: 0.5rem; margin-top: 1.25rem; padding-left: 1.2rem; list-style: disc; max-width: 62ch; color: var(--folha); }
 

@@ -108,7 +108,6 @@ export function App() {
                 <div>
                   <h3>{job.company}</h3>
                   <p>{job.role}</p>
-                  <p className="period">{job.period}</p>
                 </div>
                 <div>
                   <p className="job-text">{job.text}</p>
